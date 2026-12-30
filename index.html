@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#052c23">
+    <meta name="description" content="Wedding invitation of Pranto and Farzana, 22 January 2027.">
+
+    <title>Pranto & Farzana | Wedding Invitation</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="locked">
+
+    <!-- Background animation -->
+    <div id="particles" aria-hidden="true"></div>
+    <div id="petals" aria-hidden="true"></div>
+    <div id="confetti" aria-hidden="true"></div>
+
+    <!-- Opening invitation -->
+    <div id="intro" class="intro">
+
+        <div class="intro-content">
+
+            <div class="ornament">✦ ❦ ✦</div>
+
+            <p class="eyebrow">A Royal Wedding Invitation</p>
+
+            <div class="intro-names">
+                Pranto <span>&</span> Farzana
+            </div>
+
+            <div class="envelope" id="envelope" aria-hidden="true">
+                <div class="envelope-back"></div>
+
+                <div class="letter">
+                    <div class="letter-monogram">P & F</div>
+                    <p>You're Invited</p>
+                    <small>22 January 2027</small>
+                </div>
+
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+                <div class="wax-seal">P&F</div>
+            </div>
+
+            <p class="guest-greeting">
+                Dear <span class="guest-name">Honoured Guest</span>
+            </p>
+
+            <button class="gold-btn" id="openInvitation">
+                Open Wedding Invitation
+            </button>
+
+            <p class="small-text">Tap to reveal our special day</p>
+
+        </div>
+    </div>
+
+    <!-- Islamic background audio -->
+    <audio id="weddingMusic" loop preload="none">
+        <source src="assets/music/islamic.mp3" type="audio/mpeg">
+    </audio>
+
+    <main id="invitation" inert>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <a href="#home" class="brand">P & F</a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#couple">Couple</a>
+                <a href="#countdown">Countdown</a>
+                <a href="#venue">Venue</a>
+            </div>
+        </nav>
+
+        <!-- Hero section -->
+        <section class="hero" id="home">
+
+            <div class="lantern lantern-left" aria-hidden="true">
+                <div class="chain"></div>
+                <div class="lantern-top"></div>
+                <div class="lantern-body">✦</div>
+                <div class="lantern-bottom"></div>
+            </div>
+
+            <div class="lantern lantern-right" aria-hidden="true">
+                <div class="chain"></div>
+                <div class="lantern-top"></div>
+                <div class="lantern-body">✦</div>
+                <div class="lantern-bottom"></div>
+            </div>
+
+            <div class="hero-arch">
+
+                <div class="crescent" aria-hidden="true">☾</div>
+
+                <div class="arabic" lang="ar" dir="rtl">
+                    بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                </div>
+
+                <p class="translation">
+                    In the name of Allah, the Most Gracious,
+                    the Most Merciful
+                </p>
+
+                <div class="ornament">──── ❦ ────</div>
+
+                <p class="eyebrow">Together with our families</p>
+
+                <p class="invitation-message">
+                    We request the honour of your presence
+                    and blessings on the joyous occasion
+                    of our wedding.
+                </p>
+
+                <h1 class="couple-names">
+                    <span>Pranto</span>
+                    <span class="ampersand">&</span>
+                    <span>Farzana</span>
+                </h1>
+
+                <div class="wedding-date">
+                    <span>FRIDAY</span>
+                    <strong>22</strong>
+                    <span>JANUARY 2027</span>
+                </div>
+
+                <p class="hero-time">2:00 PM • Bangladesh Time</p>
+
+                <a href="#countdown" class="gold-btn">
+                    Explore Our Wedding ↓
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Quran verse -->
+        <section class="section blessing reveal">
+
+            <div class="ornament">✦ ❦ ✦</div>
+
+            <h2>Made for Each Other</h2>
+
+            <div class="gold-line"></div>
+
+            <p class="verse">
+                “And He placed between you affection and mercy.”
+            </p>
+
+            <p class="reference">— Surah Ar-Rum, 30:21</p>
+
+            <p class="section-description">
+                With the blessings of Almighty Allah,
+                we begin a beautiful new chapter of our lives.
+            </p>
+
+        </section>
+
+        <!-- Bride and groom -->
+        <section class="section" id="couple">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">Two Hearts, One Journey</p>
+                <h2>Meet the Couple</h2>
+                <div class="gold-line"></div>
+            </div>
+
+            <div class="couple-grid">
+
+                <article class="royal-card reveal">
+
+                    <div class="monogram">P</div>
+
+                    <p class="eyebrow">The Groom</p>
+
+                    <h3>Md. Mukhlesur Rahman Pranto</h3>
+
+                    <div class="gold-line"></div>
+
+                    <p>Beloved son of</p>
+
+                    <h4>Md. Musa</h4>
+                    <p>&</p>
+                    <h4>Mst. Shamima Nasrin</h4>
+
+                    <p class="address">
+                        Bagerhata, Bottola,<br>
+                        Jamalpur, Bangladesh
+                    </p>
+
+                </article>
+
+                <article class="royal-card reveal">
+
+                    <div class="monogram">F</div>
+
+                    <p class="eyebrow">The Bride</p>
+
+                    <h3>Mst. Farzana</h3>
+
+                    <div class="gold-line"></div>
+
+                    <p>Beloved daughter of</p>
+
+                    <h4>Md. Faridul Islam</h4>
+                    <p>&</p>
+                    <h4>Mst. Momotaz Begum</h4>
+
+                    <p class="address">
+                        Bakai, Shihata, Melandoho,<br>
+                        Jamalpur, Bangladesh
+                    </p>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Countdown -->
+        <section class="section countdown-section" id="countdown">
+
+            <div class="section-heading reveal">
+                <div class="ornament">✦ ❦ ✦</div>
+                <p class="eyebrow">The Moment We Have Been Waiting For</p>
+                <h2>Countdown to Our Big Day</h2>
+                <div class="gold-line"></div>
+            </div>
+
+            <div class="countdown reveal">
+
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Seconds</small>
+                </div>
+
+            </div>
+
+            <p id="countdownMessage">
+                Until we begin our forever
+            </p>
+
+            <button class="gold-btn" id="saveDate">
+                ♡ Save the Wedding Date
+            </button>
+
+        </section>
+
+        <!-- Wedding schedule -->
+        <section class="section" id="schedule">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">A Beautiful Celebration</p>
+                <h2>Wedding Programme</h2>
+                <div class="gold-line"></div>
+            </div>
+
+            <div class="timeline">
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-icon">✉</div>
+                    <div>
+                        <span class="timeline-time">22 January 2027</span>
+                        <h3>Wedding Invitation</h3>
+                        <p>We warmly welcome our beloved guests.</p>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-icon">♡</div>
+                    <div>
+                        <span class="timeline-time">2:00 PM</span>
+                        <h3>Wedding Celebration</h3>
+                        <p>Join us on our special day.</p>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="timeline-icon">✦</div>
+                    <div>
+                        <span class="timeline-time">With love and blessings</span>
+                        <h3>Dua & Best Wishes</h3>
+                        <p>Bless the beginning of our new journey.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Venue -->
+        <section class="section" id="venue">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">Join Our Celebration</p>
+                <h2>Wedding Venue</h2>
+                <div class="gold-line"></div>
+            </div>
+
+            <div class="venue-card reveal">
+
+                <div class="venue-icon">♧</div>
+
+                <h3>Bhumhaputra Community Center</h3>
+
+                <p>Jamalpur, Bangladesh</p>
+
+                <div class="gold-line"></div>
+
+                <p>Friday, 22 January 2027</p>
+                <p>2:00 PM</p>
+
+                <a class="gold-btn"
+                   href="https://maps.app.goo.gl/Dt4ZHtj3uA9sVYso8?g_st=ac"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    ⌖ Get Google Maps Directions
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Personal invitation -->
+        <section class="section personal-invitation reveal">
+
+            <div class="ornament">❦</div>
+
+            <h2>Your Presence Is Our Blessing</h2>
+
+            <p class="guest-greeting">
+                Dear <span class="guest-name">Honoured Guest</span>,
+            </p>
+
+            <p class="section-description">
+                Your presence, prayers and blessings
+                will make our wedding day even more special.
+                We look forward to celebrating this
+                beautiful occasion with you.
+            </p>
+
+            <div class="ornament">──── ✦ ────</div>
+
+            <p class="eyebrow">With Love</p>
+
+            <h3 class="signature">Pranto & Farzana</h3>
+
+            <div class="button-group">
+
+                <button class="gold-btn" id="shareInvitation">
+                    Share Invitation
+                </button>
+
+                <button class="outline-btn" id="copyInvitation">
+                    Copy Invitation Link
+                </button>
+
+                <button class="outline-btn" id="celebrate">
+                    ✦ Celebrate With Us
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+
+            <div class="ornament">✦ ❦ ✦</div>
+
+            <h2>Pranto & Farzana</h2>
+
+            <p>22 January 2027</p>
+
+            <div class="gold-line"></div>
+
+            <p class="developer-label">Designed & Developed by</p>
+
+            <p class="developer-name">@Riasad Chowdhury</p>
+
+            <p class="copyright">
+                © 2027 Riasad Chowdhury. All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- Floating controls -->
+    <button id="musicToggle"
+            class="floating-btn music-btn"
+            aria-label="Play Islamic audio"
+            aria-pressed="false"
+            title="Play or pause music"
+            hidden>
+        ♪
+    </button>
+
+    <button id="backToTop"
+            class="floating-btn top-btn"
+            aria-label="Back to top"
+            title="Back to top"
+            hidden>
+        ↑
+    </button>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
